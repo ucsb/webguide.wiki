@@ -38,3 +38,29 @@ For Office 2010/2013/2016: 32-bit alone, or 32-bit with Acrobat X, XI, or DC add
 
 ### Adobe InDesign to PDF workflow
 
+Adobe InDesign supports PDF tags subset. To maximize accessibility:
+1. Add alt text/figures to images using Object > Object Export Options
+2. Add tags to styles using Paragraph Styles > Export Tagging
+3. Anchor images in the text flow
+4. Use the Articles panel to define content order
+5. Use bookmarks, table of contents, hyperlinks and cross-references as needed
+6. Add Document Title to File info
+7. export using the following options:
+  a. Creative Suite 5.5: PDF interactive, Buttons and Media = include All, check Create Tagged PDF
+  b. Creative Suite 6 and Creative Cloud:
+    i. If your document contains forms, buttons, audio, video or animation then follow this workflow:
+      a. File > Export > Save As Type: PDF interactive, Forms and Media = include All, check Create Tagged PDF, check use Structure for Tab Order.
+    ii. Else, use File > Export > Save as Type "Adobe PDF (Print)" and check: Create Tagged PDF, check Books, check Hyperlinks, with Advanced > Subset Fonts when Percent of Characters Used is Less Than 0%.
+    iii. Options (i) and (ii) differ in that (i) gives many more settings unrelated to accessibility, and still offers bookmarks and/or hyperlinks if you need them. The tradeoff is only that you will loose the functionality (though optionally not the appearance) of any interactive elements.
+
+### Adobe Illustrator to PDF Workflow
+
+
+
+Then within Acrobat Pro take this PDF and use an _Action Wizard_ to perform the following tasks:
+1. Pages pane > all > Page Properties > Tab Order = Use Document Structure
+2. File > Properties > Advanced > Language
+3. File > Properties > Initial Vie > Show Document Title
+4. run Accessibility > Full Check
+
+###
