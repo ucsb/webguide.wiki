@@ -51,7 +51,7 @@ Adobe InDesign supports PDF tags subset. To maximize accessibility:
   2. Creative Suite 6 and Creative Cloud:
     i. If your document contains forms, buttons, audio, video or animation then follow this workflow:
 
-        1. File > Export > Save As Type: PDF interactive, Forms and Media = include All, check Create Tagged PDF, check use Structure for Tab Order.
+      1. File > Export > Save As Type: PDF interactive, Forms and Media = include All, check Create Tagged PDF, check use Structure for Tab Order.
 
     ii. Else, use File > Export > Save as Type "Adobe PDF (Print)" and check: Create Tagged PDF, check Books, check Hyperlinks, with Advanced > Subset Fonts when Percent of Characters Used is Less Than 0%.
 
