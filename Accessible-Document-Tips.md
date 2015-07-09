@@ -28,3 +28,13 @@ For Office 2010/2013/2016: 32-bit alone, or 32-bit with Acrobat X, XI, or DC add
 5. For PDF/UA compliance (or a more accessible file), add a Document tag as the root element above _Sect_, fix remaining issues flip the PDF/UA identifier (using Acrobat Pro).
 
 ### PowerPoint to PDF workflow
+
+1. Get your _master_ slides perfect first (or use an accessible base PowerPower pre-existing template) for reading order and alternative text (see notes section of this page for David's recipe).
+2. Run _Office 2010/2013/2016 Windows Accessibility Checker_ using File > Info > Prepare for Sharing > Check Accessibility..._. Resolve any errors, warnings and tips.
+3. Export to _PDF_ using File > Save & Send.
+  a. In PowerPoint 2013/2016 this is the Create PDF/XPS button.
+  b. Under Options uncheck Bitmap and check Accessibility.
+4. Test with _Acrobat Pro Full Accessibility Checker_.
+
+### Adobe InDesign to PDF workflow
+
