@@ -53,14 +53,24 @@ Adobe InDesign supports PDF tags subset. To maximize accessibility:
     ii. Else, use File > Export > Save as Type "Adobe PDF (Print)" and check: Create Tagged PDF, check Books, check Hyperlinks, with Advanced > Subset Fonts when Percent of Characters Used is Less Than 0%.
     iii. Options (i) and (ii) differ in that (i) gives many more settings unrelated to accessibility, and still offers bookmarks and/or hyperlinks if you need them. The tradeoff is only that you will loose the functionality (though optionally not the appearance) of any interactive elements.
 
-### Adobe Illustrator to PDF Workflow
-
-
-
 Then within Acrobat Pro take this PDF and use an _Action Wizard_ to perform the following tasks:
 1. Pages pane > all > Page Properties > Tab Order = Use Document Structure
 2. File > Properties > Advanced > Language
 3. File > Properties > Initial Vie > Show Document Title
 4. run Accessibility > Full Check
 
-###
+### Adobe Illustrator to PDF Workflow
+
+There is no alternative text or other such structures for accessibility, but:
+1. Group items into objects that would deserve to be one figure.
+2. File > File Info > Document Title
+3. File > Save As > Save as Type = Adobe PDF, select Save
+  1. set Adobe Preset = High Quality Print
+  2. set Advanced > Subset Fonts When Percent of Characters use is Less Than = 0%
+  3. choose the Save PDF button.
+
+Then perform all other PDF creation steps from within Acrobat Pro:
+1. Pages pane > all > Page Properties > Tab Order = Use Document Strcture
+2. File > Properties > Advanced > Language
+3. File > Properties > Initial View > Show Document Title
+4. run the Accessibility > Full Check and amend any issues.
