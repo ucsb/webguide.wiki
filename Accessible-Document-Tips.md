@@ -67,6 +67,7 @@ Then within Acrobat Pro take this PDF and use an _Action Wizard_ to perform the 
 ### Adobe Illustrator to PDF Workflow
 
 There is no alternative text or other such structures for accessibility, but:
+
 1. Group items into objects that would deserve to be one figure.
 2. File > File Info > Document Title
 3. File > Save As > Save as Type = Adobe PDF, select Save
