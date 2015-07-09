@@ -39,6 +39,7 @@ For Office 2010/2013/2016: 32-bit alone, or 32-bit with Acrobat X, XI, or DC add
 ### Adobe InDesign to PDF workflow
 
 Adobe InDesign supports PDF tags subset. To maximize accessibility:
+
 1. Add alt text/figures to images using Object > Object Export Options
 2. Add tags to styles using Paragraph Styles > Export Tagging
 3. Anchor images in the text flow
