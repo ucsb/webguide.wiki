@@ -33,3 +33,17 @@ In this case, you can use the `aria-label` attribute:
 <input type="text" aria-label="Search Terms" name="search-terms" id="search-terms">
 <input type="submit" value="Search">
 ```
+
+## Ensure Accessibility of Icon Fonts
+
+When using an icon font (for example, [Font Awesome](https://fortawesome.github.io/Font-Awesome/)), ensure that the purpose of the icon is also clear to users with a screen reader. You can either include explanatory text alongside the icon:
+
+```html
+<i class="fa fa-star"></i> Star
+```
+
+Or provide an `aria-label` attribute if the icon is standing on its own:
+
+```html
+<i class="fa fa-bars" aria-label="Menu"></i>
+```
