@@ -47,3 +47,46 @@ Or provide an `aria-label` attribute if the icon is standing on its own:
 ```html
 <i class="fa fa-bars" aria-label="Menu"></i>
 ```
+
+## Nest Headings Properly
+
+When using heading elements (`h1`-`h6`), follow two rules:
+
+* Only use a single `h1` element on a page
+* Lower level headings should appear below/within higher level headings (for example, a `h3` after an `h2`)
+
+For example, the following example uses heading elements properly:
+
+```html
+<h1>Gaucho Club</h1>
+
+<h2>About Us</h2>
+
+<h3>Our Mission</h3>
+
+<h3>Our Story</h3>
+
+<h2>Members</h2>
+
+<h2>In the News</h2>
+```
+
+Although the HTML5 specification allows for the use of multiple `h1`s on a page, this approach to outlining HTML pages is not fully supported in all screen readers. Thus, the rules above should still be followed, even with the use of newer HTML5 elements:
+
+```html
+<h1>Gaucho Club</h1>
+
+<section>
+    <h2>About Us</h2>
+
+    <h3>Our Mission</h3>
+
+    <h3>Our Story</h3>
+</section>
+
+<h2>Members</h2>
+
+<aside>
+    <h2>In the News</h2>
+</aside>
+```
