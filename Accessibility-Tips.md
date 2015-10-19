@@ -36,6 +36,8 @@ In this case, you can use the `aria-label` attribute:
 
 ## Ensure Accessibility of Icon Fonts
 
+(See issue [#31](https://github.com/ucsb-wsg/ucsb-wsg.github.io/issues/31))
+
 When using an icon font (for example, [Font Awesome](https://fortawesome.github.io/Font-Awesome/)), ensure that the purpose of the icon is also clear to users with a screen reader. You can either include explanatory text alongside the icon:
 
 ```html
@@ -49,6 +51,8 @@ Or provide an `aria-label` attribute if the icon is standing on its own:
 ```
 
 ## Nest Headings Properly
+
+(See issue [#54](https://github.com/ucsb-wsg/ucsb-wsg.github.io/issues/54))
 
 When using heading elements (`h1`-`h6`), follow two rules:
 
