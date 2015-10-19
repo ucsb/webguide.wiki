@@ -99,7 +99,7 @@ Although the HTML5 specification allows for the use of multiple `h1`s on a page,
 
 (See issue [#56](https://github.com/ucsb-wsg/ucsb-wsg.github.io/issues/56))
 
-When providing a "Read More" link for content, ensure that assistive technology users can parse the connection between the "Read More" link and its parent content by providing an `aria-labeledby` attribute:
+When providing a "Read More" link for content, ensure that assistive technology users can parse the connection between the "Read More" link and its parent content by providing an `aria-labelledby` attribute:
 
 ```html
 <h2 id="headline">Gauchos Win Again</h2>
