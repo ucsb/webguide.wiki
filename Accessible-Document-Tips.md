@@ -1,14 +1,16 @@
-Often times websites contain content that is not purely HTML or CSS. Sometimes events or digital documents must be redistributed on a website in Adobe PDF, Microsoft Word or other proprietary format. In these cases while the content is not HTML based an effort can still be made to create content that is Accessible.
+Often times websites contain content that is not purely HTML or CSS. Sometimes digital documents must be distributed on a website in Adobe PDF, Microsoft Word, or other proprietary format. In these cases, while the content is not HTML-based, an effort can still be made to create content that is accessible.
 
-## Creating Accessible Documents from a Word Processor Application
+## Creating Accessible Documents from a Word Processing Application
 
-When using a Word Processor application such as Libre Office or Microsoft Word, we recommend that the content author attempt to make use of [Styles or Headings within your documents](http://www.wikihow.com/Use-Styles-in-Word-Processing).
+When using a Word Processing application such as Microsoft Word, we recommend that the content author attempt to make use of [styles or headings within your documents](http://www.wikihow.com/Use-Styles-in-Word-Processing).
 
-While a Word Processor may seem like a simple tool serious study must be undertaken to fully learn it's appropriate use. For example, often times content authors will bold text to be seen as headings or use tables as a means to create fake visual columns within content &mdash; these are workflows that are to be avoided as they lead to inaccessible documents. A proper walkthrough of document creation is beyond the scope of this document but there are numerous examples available online. For example this [slideshow presentation](http://2011.rmll.info/IMG/odp/CreatingAccessibleDocuments_CStrobbe_RMLL_20110713.odp) by the [AEGIS Project - Open Accessibility Everywhere](http://www.aegis-project.eu/) group.
+While a Word Processing application may seem like a simple tool, serious study must be undertaken to fully learn its appropriate use.
 
-## Creating a PDF from a digital document
+For example, content authors will often bold text to be seen as headings or use tables as a means to create fake visual columns within content&mdash;these are workflows that are to be avoided as they lead to inaccessible documents.
 
+A comprehensive walk-through of creating accessible digital documents is beyond the scope of this document but there are numerous examples available online. For general tips, view a [slideshow presentation](http://2011.rmll.info/IMG/odp/CreatingAccessibleDocuments_CStrobbe_RMLL_20110713.odp) by the [AEGIS Project - Open Accessibility Everywhere](http://www.aegis-project.eu/) group.
 
+## Creating a PDF from a Digital Document
 
 ### Microsoft Office to PDF Workflow
 
