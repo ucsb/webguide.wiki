@@ -8,7 +8,6 @@
 * Form design
 * ARIA
 * Embedding HTML5 video
-* HTML5 picture element
 
 ## Need Discussion
 
