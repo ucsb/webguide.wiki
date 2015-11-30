@@ -1,4 +1,4 @@
-(See [discussion](https://github.com/ucsb-wsg/ucsb-wsg.github.io/issues/71))
+(See issue [#71](https://github.com/ucsb-wsg/ucsb-wsg.github.io/issues/71))
 
 Images are a particularly difficult challenge for responsive designs: each individual image should shrink and scale its dimensions to fit the surrounding responsive layout. Beyond simple dimensions, however, other aspects of the image should also adapt, including the file size, the pixel density, and even the art direction.
 
