@@ -75,7 +75,7 @@ For example, the following example uses heading elements properly:
 <h2>In the News</h2>
 ```
 
-Although the HTML5 specification allows for the use of multiple `h1`s on a page, this approach to outlining HTML pages is not fully supported in all screen readers. Thus, the rules above should still be followed, even with the use of newer HTML5 elements:
+The HTML5 specification _used_ to allow for the use of multiple `h1`s on a page, but this approach [never gained support](http://html5doctor.com/computer-says-no-to-html5-document-outline/). Thus, the rules above should still be followed, even with the use of newer HTML5 elements:
 
 ```html
 <h1>Gaucho Club</h1>
