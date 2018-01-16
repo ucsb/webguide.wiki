@@ -7,8 +7,8 @@
 
 ## Favicons and Touch Icons
 
-* [Everything you always wanted to know about touch icons](https://mathiasbynens.be/notes/touch-icons)
 * [Understanding the Favicon](http://www.jonathantneal.com/blog/understand-the-favicon/)
+* [Everything you always wanted to know about touch icons](https://mathiasbynens.be/notes/touch-icons)
 
 ​​## Header
 
