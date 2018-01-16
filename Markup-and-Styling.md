@@ -7,10 +7,10 @@
 
 ## Favicons and Touch Icons
 
-* [Understanding the Favicon](http://www.jonathantneal.com/blog/understand-the-favicon/)
 * [Everything you always wanted to know about touch icons](https://mathiasbynens.be/notes/touch-icons)
+* [Understanding the Favicon](http://www.jonathantneal.com/blog/understand-the-favicon/)
 
-​​## Header
+## Header
 
 * [HTML5 DOCTYPE](http://ejohn.org/blog/html5-doctype/)
 * [UTF-7: the case of the missing charset](https://code.google.com/p/doctype-mirror/wiki/ArticleUtf7)
