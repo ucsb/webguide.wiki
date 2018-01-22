@@ -24,6 +24,7 @@
 
 * [Iframes, onload, and document.domain](www.nczonline.net/blog/2009/09/15/iframes-onload-and-documentdomain/)
 * [Why Your Links Should Never Say "Click Here"](http://uxmovement.com/content/why-your-links-should-never-say-click-here/)
+* [Seriously, Don’t Use Icon Fonts](https://cloudfour.com/thinks/seriously-dont-use-icon-fonts/)
 
 ## Resources
 
