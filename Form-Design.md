@@ -1,5 +1,12 @@
+## Placeholder Guidance 
+
+(Can be added here: https://webguide.ucsb.edu/html/#forms)
+
 * Guidance on use of placeholders as labels or how to label without using a label
 * Warning on the low contrast of placeholder text against input text box?
+
+## Unsorted Content
+
 * Easy to use with keyboard only
 * Easy to identify fields
 * Fields that fit the content (e.g. input size) (i.e. Width of fields should match expected content)
