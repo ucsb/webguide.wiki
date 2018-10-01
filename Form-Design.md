@@ -5,13 +5,18 @@
 * Guidance on use of placeholders as labels or how to label without using a label
 * Warning on the low contrast of placeholder text against input text box?
 
+## Field Visual Guidance
+
+(Can be added here: https://webguide.ucsb.edu/css/#display)
+
+* Easy to identify fields
+
 ## Duplicate Content
 
 * Easy to use with keyboard only (https://webguide.ucsb.edu/web-accessibility/)
 
 ## Unsorted Content
 
-* Easy to identify fields
 * Fields that fit the content (e.g. input size) (i.e. Width of fields should match expected content)
 * Appropriate feedback on limits and errors
 * Labels on every field
