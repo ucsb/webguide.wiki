@@ -1,9 +1,10 @@
-## Placeholder Guidance 
+## Forms HTML Guidance
 
 (Can be added here: https://webguide.ucsb.edu/html/#forms)
 
 * Guidance on use of placeholders as labels or how to label without using a label
 * Warning on the low contrast of placeholder text against input text box?
+* Fields that fit the content (e.g. input size) (i.e. Width of fields should match expected content)
 
 ## Field Visual Guidance
 
@@ -17,7 +18,6 @@
 
 ## Unsorted Content
 
-* Fields that fit the content (e.g. input size) (i.e. Width of fields should match expected content)
 * Appropriate feedback on limits and errors
 * Labels on every field
 * Labels properly linked to field with markup
