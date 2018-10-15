@@ -5,6 +5,7 @@
 * Guidance on use of placeholders as labels or how to label without using a label
 * Warning on the low contrast of placeholder text against input text box?
 * Fields that fit the content (e.g. input size) (i.e. Width of fields should match expected content)
+* Appropriate feedback on limits and errors
 
 ## Field Visual Guidance
 
@@ -18,7 +19,6 @@
 
 ## Unsorted Content
 
-* Appropriate feedback on limits and errors
 * Labels on every field
 * Labels properly linked to field with markup
 * Proper label markup for Checkboxes/radio buttons
