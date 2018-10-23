@@ -1,4 +1,6 @@
-## Forms HTML Guidance
+## Sorted Content
+
+### Forms HTML Guidance
 
 (Can be added here: https://webguide.ucsb.edu/html/#forms)
 
@@ -7,13 +9,13 @@
 * Fields that fit the content (e.g. input size) (i.e. Width of fields should match expected content)
 * Appropriate feedback on limits and errors
 
-## Field Visual Guidance
+### Field Visual Guidance
 
 (Can be added here: https://webguide.ucsb.edu/css/#display)
 
 * Easy to identify fields
 
-## Duplicate Content
+### Duplicate Content
 
 * Easy to use with keyboard only (https://webguide.ucsb.edu/web-accessibility/)
 
