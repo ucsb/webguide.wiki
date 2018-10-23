@@ -19,9 +19,12 @@
 
 * Easy to use with keyboard only (https://webguide.ucsb.edu/web-accessibility/)
 
+### Form Labels
+
+* Labels on every field (https://webguide.ucsb.edu/html/#forms)
+
 ## Unsorted Content
 
-* Labels on every field
 * Labels properly linked to field with markup
 * Proper label markup for Checkboxes/radio buttons
 * Text counters on textareas 
