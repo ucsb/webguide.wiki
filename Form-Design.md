@@ -18,9 +18,6 @@
 ### Duplicate Content
 
 * Easy to use with keyboard only (https://webguide.ucsb.edu/web-accessibility/)
-
-### Form Labels
-
 * Labels on every field (https://webguide.ucsb.edu/html/#forms)
 * Labels properly linked to field with markup (https://webguide.ucsb.edu/html/#forms)
 
