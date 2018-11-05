@@ -15,15 +15,17 @@
 
 * Easy to identify fields
 
+### Checkbox/Radio Button Labels
+
+(Can be added here: https://webguide.ucsb.edu/html/#forms)
+
+* Proper label markup for Checkboxes/radio buttons
+
 ### Duplicate Content
 
 * Easy to use with keyboard only (https://webguide.ucsb.edu/web-accessibility/)
 * Labels on every field (https://webguide.ucsb.edu/html/#forms)
 * Labels properly linked to field with markup (https://webguide.ucsb.edu/html/#forms)
-
-### Checkbox/Radio Button Labels
-
-* Proper label markup for Checkboxes/radio buttons (https://webguide.ucsb.edu/html/#forms)
 
 ## Unsorted Content
 
