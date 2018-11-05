@@ -21,8 +21,11 @@
 * Labels on every field (https://webguide.ucsb.edu/html/#forms)
 * Labels properly linked to field with markup (https://webguide.ucsb.edu/html/#forms)
 
+### Checkbox/Radio Button Labels
+
+* Proper label markup for Checkboxes/radio buttons (https://webguide.ucsb.edu/html/#forms)
+
 ## Unsorted Content
 
-* Proper label markup for Checkboxes/radio buttons
 * Text counters on textareas 
 * Match fields to expected data type (Example: Credit card expiration month. On the cards it is always numbers, but I've seen dropdowns that spell out the month so I have to THINK which month is "04". Also see crazy limits on field like Email Address: "Cannot be longer than 50chars" when the email spec is 254 chars.
