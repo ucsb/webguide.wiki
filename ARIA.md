@@ -1,6 +1,6 @@
 # Pages
 
-- [ ] 404
+- [x] 404
 - [ ] About
 - [ ] Best Practice Templates
 - [ ] Browsers
