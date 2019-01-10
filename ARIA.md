@@ -1,7 +1,7 @@
 # Pages
 
 - [x] 404
-- [ ] About
+- [x] About
 - [ ] Best Practice Templates
 - [ ] Browsers
 - [ ] Campus Resources
