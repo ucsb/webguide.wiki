@@ -3,7 +3,7 @@
 - [x] 404
 - [x] About
 - [x] Best Practice Templates
-- [ ] Browsers
+- [x] Browsers
 - [ ] Campus Resources
 - [ ] Checklist
 - [ ] Contact
