@@ -4,7 +4,7 @@
 - [x] About
 - [x] Best Practice Templates
 - [x] Browsers
-- [ ] Campus Resources
+- [x] Campus Resources
 - [ ] Checklist
 - [ ] Contact
 - [ ] CSS
