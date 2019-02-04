@@ -5,7 +5,7 @@
 - [x] Best Practice Templates
 - [x] Browsers
 - [x] Campus Resources
-- [ ] Checklist
+- [x] Checklist
 - [ ] Contact
 - [ ] CSS
 - [ ] E-mail Addresses
