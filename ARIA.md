@@ -6,7 +6,7 @@
 - [x] Browsers
 - [x] Campus Resources
 - [x] Checklist
-- [ ] Contact
+- [x] Contact
 - [ ] CSS
 - [ ] E-mail Addresses
 - [ ] Examples
