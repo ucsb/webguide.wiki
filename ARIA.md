@@ -7,7 +7,7 @@
 - [x] Campus Resources
 - [x] Checklist
 - [x] Contact
-- [ ] CSS
+- [x] CSS
 - [ ] E-mail Addresses
 - [ ] Examples
 - [ ] Favicon and Touch Icons
