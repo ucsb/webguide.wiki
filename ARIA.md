@@ -8,7 +8,7 @@
 - [x] Checklist
 - [x] Contact
 - [x] CSS
-- [ ] E-mail Addresses
+- [x] E-mail Addresses
 - [ ] Examples
 - [ ] Favicon and Touch Icons
 - [ ] Footer
