@@ -9,7 +9,7 @@
 - [x] Contact
 - [x] CSS
 - [x] E-mail Addresses
-- [ ] Examples
+- [x] Examples
 - [ ] Favicon and Touch Icons
 - [ ] Footer
 - [ ] Frameworks
