@@ -10,7 +10,7 @@
 - [x] CSS
 - [x] E-mail Addresses
 - [x] Examples
-- [ ] Favicon and Touch Icons
+- [x] Favicon and Touch Icons
 - [ ] Footer
 - [ ] Frameworks
 - [ ] Header
