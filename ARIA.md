@@ -11,7 +11,7 @@
 - [x] E-mail Addresses
 - [x] Examples
 - [x] Favicon and Touch Icons
-- [ ] Footer
+- [x] Footer
 - [ ] Frameworks
 - [ ] Header
 - [ ] HTML
@@ -26,3 +26,7 @@
 - [ ] Viewport Dimensions
 - [ ] Web Accessibility
 - [ ] Web Security
+
+## Footer
+
+* Should include a reference to "contentinfo" (https://developer.mozilla.org/en-US/docs/Web/Accessibility/ARIA/Roles/Contentinfo_role)
