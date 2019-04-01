@@ -13,7 +13,7 @@
 - [x] Favicon and Touch Icons
 - [x] Footer
 - [x] Frameworks
-- [ ] Header
+- [x] Header
 - [ ] HTML
 - [ ] Index
 - [ ] Policies
