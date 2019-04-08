@@ -14,7 +14,7 @@
 - [x] Footer
 - [x] Frameworks
 - [x] Header
-- [ ] HTML
+- [x] HTML
 - [ ] Index
 - [ ] Policies
 - [ ] Resources
