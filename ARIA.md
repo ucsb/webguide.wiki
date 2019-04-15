@@ -15,7 +15,7 @@
 - [x] Frameworks
 - [x] Header
 - [x] HTML
-- [ ] Index
+- [x] Index
 - [ ] Policies
 - [ ] Resources
 - [ ] Search
