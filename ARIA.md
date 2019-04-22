@@ -16,7 +16,7 @@
 - [x] Header
 - [x] HTML
 - [x] Index
-- [ ] Policies
+- [x] Policies
 - [ ] Resources
 - [ ] Search
 - [ ] SEO
