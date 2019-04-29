@@ -17,7 +17,7 @@
 - [x] HTML
 - [x] Index
 - [x] Policies
-- [ ] Resources
+- [x] Resources
 - [ ] Search
 - [ ] SEO
 - [ ] Site Map
