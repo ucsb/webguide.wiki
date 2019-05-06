@@ -18,7 +18,7 @@
 - [x] Index
 - [x] Policies
 - [x] Resources
-- [ ] Search
+- [x] Search
 - [ ] SEO
 - [ ] Site Map
 - [ ] UCSB Graphic Identity
