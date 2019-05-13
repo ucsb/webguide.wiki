@@ -19,7 +19,7 @@
 - [x] Policies
 - [x] Resources
 - [x] Search
-- [ ] SEO
+- [x] SEO
 - [ ] Site Map
 - [ ] UCSB Graphic Identity
 - [ ] URLs
