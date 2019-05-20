@@ -20,7 +20,7 @@
 - [x] Resources
 - [x] Search
 - [x] SEO
-- [ ] Site Map
+- [x] Site Map
 - [ ] UCSB Graphic Identity
 - [ ] URLs
 - [ ] Viewport Dimensions
