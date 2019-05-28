@@ -21,7 +21,7 @@
 - [x] Search
 - [x] SEO
 - [x] Site Map
-- [ ] UCSB Graphic Identity
+- [x] UCSB Graphic Identity
 - [ ] URLs
 - [ ] Viewport Dimensions
 - [ ] Web Accessibility
