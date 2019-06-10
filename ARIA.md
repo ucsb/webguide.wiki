@@ -23,7 +23,7 @@
 - [x] Site Map
 - [x] UCSB Graphic Identity
 - [x] URLs
-- [ ] Viewport Dimensions
+- [x] Viewport Dimensions
 - [ ] Web Accessibility
 - [ ] Web Security
 
